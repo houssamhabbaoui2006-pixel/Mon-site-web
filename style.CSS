@@ -1,0 +1,81 @@
+nav{
+    text-align: center;
+    background-color: #222;
+    padding: 10px;
+}
+nav ul{
+    list-style-type: none;
+    padding: 0;
+}
+nav ul li{
+    display: inline;
+    margin-right: 20px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+nav ul li a:hover{
+    background-color: rgb(240, 135, 6);
+}
+.rec{
+    background-image: url(aa.png.jpg);
+    background-size: cover;
+    text-align: center;
+    padding: 100px 0;
+    color: #fff;
+}
+.multiple{
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    color: #fff;
+}
+section{
+    text-align: center;
+    padding: 50px 0;
+}
+.menu{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.sous-menu{
+    flex: 1 1 300px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 7px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s; box-shadow: 0.3s;
+    overflow: hidden;
+}
+.sous-menu:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2) ;
+}
+.sous-menu h3{
+    background-color: #333;
+    color: #fff;
+    margin: 0;
+    padding: 10px;
+}
+.sous-menu img{
+    width: 100%;
+    height: auto;
+}
+.sous-menu p{
+    margin: 10px;
+}
+section h2{
+    font-size: 30px;
+}
+.section p{
+    font-size: 25px;
+}
+footer{
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 10px auto;
+}
